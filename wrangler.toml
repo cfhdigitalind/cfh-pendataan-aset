@@ -1,0 +1,8 @@
+name = "cfh-pendataan-aset"
+main = "src/index.js"
+compatibility_date = "2026-12-28"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aplikasi-aset-db"
+database_id = "9bf6347e-9cf4-42c8-8379-98c766d41b2b"
